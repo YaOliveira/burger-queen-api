@@ -14,10 +14,10 @@
   "author": "Yara Oliveira",
   "license": "ISC",
   "dependencies": {
-    "express": "^4.17.1",
+    "express": "^4.22.0",
     "nodemon": "^1.19.1",
-    "sequelize": "^5.9.0",
+    "sequelize": "^6.37.8",
     "sequelize-cli": "^5.5.0",
-    "sqlite3": "^4.0.9"
+    "sqlite3": "^4.2.0"
   }
 }
